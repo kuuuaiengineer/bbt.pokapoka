@@ -1,0 +1,18 @@
+{
+  "name": "ぽかぽか体温ノート",
+  "short_name": "ぽか体温",
+  "description": "基礎体温・生理記録（参考予測つき）",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff5f8",
+  "theme_color": "#ffd6e8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

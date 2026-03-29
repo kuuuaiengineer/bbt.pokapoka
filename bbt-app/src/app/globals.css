@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff5f8;
+  --foreground: #3d2c36;
+  --bbt-bg: #fff5f8;
+  --bbt-ink: #3d2c36;
+  --bbt-mute: #7a656f;
+  --bbt-card: #ffffff;
+  --bbt-border: #f0dfe8;
+  --bbt-accent: #ffd6e8;
+  --bbt-accent-2: #ffe8f3;
+  --bbt-accent-strong: #e85d8c;
+  --bbt-shadow: 0 10px 40px rgba(232, 93, 140, 0.12);
+  --bbt-chart-line: #e85d8c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-nunito);
+}
+
+@layer base {
+  a[href] {
+    cursor: pointer;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  summary {
+    cursor: pointer;
+  }
+  label:has(input[type="checkbox"]),
+  label:has(input[type="radio"]),
+  label:has(input[type="date"]),
+  label:has(input[type="time"]) {
+    cursor: pointer;
+  }
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--bbt-bg);
+  background-image: radial-gradient(1200px 600px at 10% -10%, #ffe0ef 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #e8f4ff 0%, transparent 50%);
+  color: var(--foreground);
+  font-family: var(--font-nunito), system-ui, sans-serif;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+}
